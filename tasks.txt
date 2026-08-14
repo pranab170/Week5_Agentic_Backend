@@ -1,0 +1,3 @@
+Fix the FastAPI routing bug.
+Complete the LangGraph tool integration.
+Play a few Valorant matches in the evening.
